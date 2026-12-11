@@ -4,7 +4,8 @@ import django
 os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'djangoproj.settings')
 django.setup()
 
-from django.contrib.auth import get_user_model
+# django.setup() must run before this import
+from django.contrib.auth import get_user_model  # noqa: E402
 
 User = get_user_model()
 
