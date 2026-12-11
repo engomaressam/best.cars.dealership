@@ -183,7 +183,7 @@ python manage.py migrate
 python manage.py createsuperuser
 # Username: admin
 # Email: admin@bestcars.com
-# Password: admin123
+# Password: choose your own
 ```
 
 7. **Build React frontend**

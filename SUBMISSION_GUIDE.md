@@ -250,7 +250,7 @@ node create_screenshots.js
 
 ### Manual Steps:
 1. Open http://localhost:8000
-2. Login with: admin / admin123
+2. Log in with the superuser you created
 3. Navigate through pages
 4. Take screenshots as needed
 
