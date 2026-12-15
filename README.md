@@ -343,14 +343,14 @@ Contributions are welcome! Please follow these steps:
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+Apache-2.0, the licence of IBM's capstone template. See `LICENSE`.
 
 ## Author
 
-**Omar Essam**
+**Omar Essam El Sherbiny**
+- Website: [omaressam.web.app](https://omaressam.web.app)
+- LinkedIn: [Omar Essam El Sherbiny](https://www.linkedin.com/in/omar-essam-el-sherbiny-b602279b/)
 - GitHub: [@engomaressam](https://github.com/engomaressam)
-- Email: omaressamrme@gmail.com
-- LinkedIn: [Your LinkedIn Profile](#)
 
 ## Acknowledgments
 
@@ -365,10 +365,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 For issues, questions, or suggestions:
 - Open an issue on GitHub
-- Contact: omaressamrme@gmail.com
 
----
-
-Star this repository if you found it helpful!
-
-**Built with by Omar Essam**
